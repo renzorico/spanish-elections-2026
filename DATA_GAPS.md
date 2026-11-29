@@ -66,7 +66,7 @@ Proclaimed candidacies verified against BOE 3 Nov 2026 (BOE-A-2026-23103) on 4 N
 - `inm-reducir-llegadas` and `ins-referendum-monarquia` remain low-coverage (few parties take explicit positions); kept, because their absence is itself informative, and missing positions do not affect scores.
 
 ## Added after the Codex audit (2026-10-31)
-- `https://www.infoelectoral.interior.gob.es/` and `https://www.juntaelectoralcentral.es/` (official voting information, linked from the election explainer) could not be opened from the build sandbox (network policy / connection reset). They are well-known official domains, but have not been re-checked there. The Correos postal-vote page was verified (HTTP 200).
+- `https://infoelectoral.interior.gob.es/` and `https://www.juntaelectoralcentral.es/` (official voting information, linked from the election explainer) could not be opened from the build sandbox (network policy / connection reset). They are well-known official domains, but have not been re-checked there. The Correos postal-vote page was verified (HTTP 200).
 - Postal-vote deadlines are reported inconsistently by the press (deposit on 25 or 26 November), so the site gives no dates and links to the official pages.
 - `inm-devolver-irregulares`: the Congreso open-data directory returned 403 for the Vox PNL of 23/04/2024 on returns, so no vote is cited for it.
 - The full PSC–ERC agreement text could not be opened; PSOE's position on `ter-concierto-ccaa` is therefore `no_clear_position` (audit C-S01) rather than inferred from press summaries.
