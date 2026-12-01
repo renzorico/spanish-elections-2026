@@ -276,7 +276,7 @@ function viewHome() {
 const calHref = () => `29n-${state.lang}.ics`;
 const fmtDate = (iso, opts = { day: 'numeric', month: 'long', year: 'numeric' }) =>
   new Intl.DateTimeFormat(state.lang === 'es' ? 'es-ES' : 'en-GB', { timeZone: 'UTC', ...opts }).format(new Date(`${iso}T12:00:00Z`));
-const INFOELECTORAL = 'https://www.infoelectoral.interior.gob.es/';
+const INFOELECTORAL = 'https://infoelectoral.interior.gob.es/';
 
 /** One-line banner that changes with the election phase (reflection day, polling day, after). */
 function phaseBanner() {
